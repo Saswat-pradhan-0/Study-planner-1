@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+body.dark {
+  background: #0f172a;
+  color: white;
+}
+
+body.light {
+  background: #f1f5f9;
+  color: #111;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.card {
+  padding: 15px;
+  margin: 12px auto;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+body.dark .card {
+  background: #1e293b;
+}
+
+body.light .card {
+  background: #ffffff;
+  color: #111;
+}
+
+input,
+select {
+  width: 90%;
+  margin: 8px auto;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  display: block;
+  font-size: 14px;
+}
+
+body.dark input,
+body.dark select {
+  background: #e5e7eb;
+  color: #111;
+}
+
+body.light input,
+body.light select {
+  background: #f9fafb;
+  color: #111;
+}
+
+.exam-row {
+  width: 90%;
+  margin: 8px auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.exam-label {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.exam-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+.theme-toggle {
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.chart-container {
+  max-width: 400px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.chart-box {
+  padding: 15px;
+  border-radius: 12px;
+  margin: 12px auto;
+}
+
+body.dark .chart-box {
+  background: #1e293b;
+}
+
+body.light .chart-box {
+  background: #ffffff;
+}
+
+.chart-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 260px;
+}
